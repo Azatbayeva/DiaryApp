@@ -1,0 +1,53 @@
+@use '../abstracts/variables';
+*,
+*::before,
+*::after {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+body {
+	margin: 0;
+	font-family: variables.$font-main;
+	background: variables.$white;
+	display: block;
+	min-height: 80vh;
+}
+.container {
+	min-height: 100vh;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	background: #f9fafb;
+}
+
+.phone-container {
+	width: 100%;
+	max-width: 400px;
+	margin: 0 auto;
+	background: #f7f7f7;
+	padding: 25px;
+	border-radius: 6px;
+	box-sizing: border-box;
+}
+
+ul,
+ol {
+	list-style: none;
+}
+
+a {
+	text-decoration: none;
+	color: inherit;
+}
+
+button,
+input,
+textarea,
+select {
+	font: inherit;
+	border: none;
+	outline: none;
+	background: none;
+}

@@ -1,0 +1,44 @@
+@use '../abstracts/variables' as vr;
+@use '../abstracts/mixsins' as mx;
+.register__card {
+	width: 350px;
+	max-width: 100%;
+	background: #fff;
+	border-radius: 14px;
+	border: 1px solid #e5e7eb;
+	padding: 30px 20px;
+	&-head {
+		@include mx.head-text;
+	}
+	&-text {
+		@include mx.text-style;
+		margin-bottom: 6px;
+		font-size: 26px;
+	}
+	&-des {
+		@include mx.text-style;
+		font-size: 16px;
+	}
+	form {
+		display: flex;
+		flex-direction: column;
+	}
+	label {
+		@include mx.label;
+	}
+	input {
+		padding: 18px;
+		margin-top: 5px;
+		border: 1px solid #e5e5e5;
+		border-radius: 6px;
+	}
+	&-account {
+		@include mx.check;
+	}
+	.btn {
+		@include mx.btn;
+	}
+	a {
+		text-decoration: underline;
+	}
+}

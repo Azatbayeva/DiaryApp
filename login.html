@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>Login</title>
+	<link rel="stylesheet" href="./css/main.min.css" />
+</head>
+
+<body>
+	<div class="container">
+		<div class="login__card">
+			<h1 class="login__card-head">Login</h1>
+			<h2 class="login__card-text">Welcome back!</h2>
+			<p class="login__card-des">Enter your Email and Password</p>
+
+			<form id="login-form">
+				<label>Email</label>
+				<input type="email" id="login-email" placeholder="you@example.com" />
+
+				<label>Password</label>
+				<input type="password" id="login-password" placeholder="Enter your password" required />
+				<p class="login__card-account">
+					Don't have an account? <a href="register.html">Register</a>
+				</p>
+				<button type="submit" class="btn">Login</button>
+			</form>
+		</div>
+	</div>
+	<script src="./js/login.js"></script>
+</body>
+
+</html>

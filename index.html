@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>Diary App</title>
+	<link rel="stylesheet" href="./css/main.min.css" />
+</head>
+
+<body>
+	<div class="phone-container">
+		<div class="home">
+			<header class="home__header">
+				<div class="home__brand">
+					<img class="home__logo" src="./assests/logo.png" alt="diary" />
+				</div>
+				<button class="home__bell" aria-label="notifications">
+					<img src="./assests/call.png" alt="bell" />
+				</button>
+			</header>
+			<section class="home__card">
+				<p class="home__hello">Hello, John Doe</p>
+				<h2 class="home__question">How are you<br />doing today?</h2>
+				<div class="home__moods" id="emojiFeedback">
+					<button class="mood mood--sad" data-emoji="😞" data-color="#FFB6A6">
+						😞
+					</button>
+					<button class="mood mood--meh" data-emoji="😕" data-color="#FFCF55">
+						😕
+					</button>
+					<button class="mood mood--ok" data-emoji="😐" data-color="#FFF731">
+						😐
+					</button>
+					<button class="mood mood--good" data-emoji="😊" data-color="#00FFFF">
+						😊
+					</button>
+					<button class="mood mood--great" data-emoji="😁" data-color="#29E259">
+						😁
+					</button>
+				</div>
+			</section>
+			<div class="home__recentTop">
+				<h3 class="home__recentTitle">Recently added</h3>
+				<a class="home__viewAll" href="./dashboard.html">View All</a>
+			</div>
+			<div id="recentMemoryCard"></div>
+			<div class="bottom-nav">
+				<a href="./add-memory.html" class="fab">
+					<img src="./assests/Vector.png" alt="add" />
+				</a>
+				<div class="nav-icons">
+					<a href="./index.html"><img src="./assests/home.svg" alt="home" /></a>
+					<a href="./dashboard.html"><img src="./assests/dashboard.svg" alt="dashboard" /></a>
+					<a href="./add-memory.html"><img src="./assests/diary.svg" alt="diary" /></a>
+					<a href="./details.html"><img src="./assests/sittings.svg" alt="settings" /></a>
+				</div>
+			</div>
+		</div>
+	</div>
+	<script src="./js/index.js"></script>
+</body>
+
+</html>

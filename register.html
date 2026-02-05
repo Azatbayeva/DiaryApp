@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>Register</title>
+	<link rel="stylesheet" href="./css/main.min.css" />
+</head>
+
+<body>
+	<div class="container">
+		<div class="register__card">
+			<h1 class="register__card-head">Register</h1>
+			<h2 class="register__card-text">Let’s get started!</h2>
+			<p class="register__card-des">Input your Email Address & Password</p>
+
+			<form id="register-form">
+				<label>Email</label>
+				<input type="email" id="reg-email" placeholder="edwardjose@email.com" />
+
+				<label>Password</label>
+				<input placeholder="Must contain atleast 6 character" type="password" id="reg-password" required
+					minlength="6" />
+
+				<p class="register__card-account">
+					Already have an account? <a href="/login.html">Login</a>
+				</p>
+
+				<button type="submit" class="btn">Continue</button>
+			</form>
+		</div>
+	</div>
+	<script src="./js/register.js"></script>
+</body>
+
+</html>

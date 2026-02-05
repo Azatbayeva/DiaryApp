@@ -1,0 +1,79 @@
+@use '../abstracts/variables' as vr;
+@use '../abstracts/mixsins' as mx;
+
+.login__card {
+	width: 350px;
+	max-width: 100%;
+	padding: 30px 24px;
+	background: #fff;
+	border-radius: 14px;
+	border: 1px solid #e5e7eb;
+
+	&-head {
+		@include mx.head-text;
+	}
+
+	&-text {
+		text-align: center;
+		font-size: 26px;
+		font-weight: 700;
+		margin-bottom: 8px;
+	}
+
+	&-des {
+		text-align: center;
+		color: rgba(0, 0, 0, 0.55);
+		font-size: 14px;
+		margin-bottom: 26px;
+	}
+
+	form {
+		display: flex;
+		flex-direction: column;
+	}
+
+	label {
+		@include mx.label;
+		margin-bottom: 4px;
+	}
+
+	input {
+		padding: 14px 16px;
+		border-radius: 10px;
+		border: 1px solid #d1d5db; // 🔹 input border
+		margin-bottom: 18px;
+		font-size: 14px;
+		transition: border-color 0.2s, box-shadow 0.2s;
+
+		&:focus {
+			outline: none;
+			border-color: #6366f1; // 🔹 focus rangi
+			box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.15);
+		}
+	}
+
+	&-account {
+		@include mx.check;
+		margin-bottom: 18px;
+	}
+
+	.btn {
+		@include mx.btn;
+		border-radius: 10px;
+		transition: background 0.3s, transform 0.2s;
+	}
+
+	.btn:hover {
+		background: #333;
+		transform: translateY(-1px);
+	}
+
+	a {
+		text-decoration: underline;
+		color: #4f46e5;
+
+		&:hover {
+			opacity: 0.8;
+		}
+	}
+}

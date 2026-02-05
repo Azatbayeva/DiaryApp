@@ -1,0 +1,75 @@
+@use '../abstracts/variables' as vr;
+@mixin flex-center {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+}
+
+@mixin justflex {
+	display: flex;
+	align-items: center;
+}
+
+@mixin btn {
+	padding: 12px;
+	background: black;
+	border: none;
+	cursor: pointer;
+	border-radius: 6px;
+	color: #fff;
+	font-feature-settings: 'liga' off, 'clig' off;
+	font-family: Inter;
+	font-size: 16px;
+	font-style: normal;
+	font-weight: 700;
+	line-height: normal;
+	&:hover {
+		background: #333;
+	}
+}
+
+@mixin head-text {
+	color: vr.$secondary-color;
+	margin: 20px auto;
+	text-align: center;
+	font-feature-settings: 'liga' off, 'clig' off;
+	font-family: Manrope;
+	font-size: 25px;
+	font-style: normal;
+	font-weight: 500;
+	line-height: normal;
+}
+
+@mixin check {
+	padding: 35px 0px 19px 0px;
+	color: #000;
+	text-align: center;
+	font-feature-settings: 'liga' off, 'clig' off;
+	font-family: Manrope;
+	font-size: 15px;
+	font-style: normal;
+	font-weight: 700;
+	line-height: normal;
+}
+@mixin label {
+	margin-top: 10px;
+	color: rgba(0, 0, 0, 0.7);
+	font-feature-settings: 'liga' off, 'clig' off;
+	font-family: Inter;
+	font-size: 12px;
+	font-style: normal;
+	font-weight: 400;
+	line-height: normal;
+	text-transform: capitalize;
+}
+
+@mixin text-style {
+	font-style: normal;
+	font-weight: 700;
+	line-height: normal;
+	color: #000;
+	text-align: center;
+	font-feature-settings: 'liga' off, 'clig' off;
+	text-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
+	font-family: Manrope;
+}

@@ -1,0 +1,174 @@
+@use '../abstracts/mixsins' as mx;
+.dashboard {
+	padding-bottom: 120px;
+	.dash__header {
+		@include mx.flex-center;
+		margin-bottom: 14px;
+	}
+	.dash__logo {
+		height: 20px;
+		width: auto;
+		object-fit: contain;
+	}
+	.dash__bell {
+		border: none;
+		background: none;
+		cursor: pointer;
+		img {
+			width: 18px;
+			height: 18px;
+			object-fit: contain;
+		}
+	}
+	.dash__search {
+		background: #fff;
+		border-radius: 14px;
+		padding: 12px 12px;
+		display: flex;
+		align-items: center;
+		gap: 10px;
+		box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+		margin-bottom: 14px;
+	}
+	.dash__searchIcon {
+		font-size: 16px;
+		opacity: 0.6;
+	}
+	.dash__search input {
+		width: 100%;
+		font-size: 14px;
+		background: transparent;
+	}
+	.dash__calendar {
+		background: #fff;
+		border-radius: 14px;
+		padding: 14px;
+		box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+		margin-bottom: 14px;
+	}
+	.cal__top {
+		@include mx.flex-center;
+		margin-bottom: 10px;
+	}
+	.cal__month {
+		display: inline-flex;
+		align-items: center;
+		gap: 8px;
+		font-size: 14px;
+		font-weight: 600;
+		color: #222;
+	}
+	.cal__monthIcon {
+		font-size: 14px;
+		opacity: 0.8;
+	}
+	.cal__actions {
+		display: flex;
+		gap: 6px;
+	}
+	.cal__btn {
+		width: 28px;
+		height: 28px;
+		border-radius: 10px;
+		cursor: pointer;
+		background: #f2f2f2;
+		font-size: 16px;
+	}
+	.cal__dow {
+		display: grid;
+		grid-template-columns: repeat(7, 1fr);
+		gap: 6px;
+		font-size: 12px;
+		color: #8a8a8a;
+		margin-bottom: 8px;
+		text-align: center;
+	}
+	.cal__grid {
+		display: grid;
+		grid-template-columns: repeat(7, 1fr);
+		gap: 6px;
+	}
+	.cal__day {
+		@include mx.flex-center;
+		height: 30px;
+		border-radius: 12px;
+		font-size: 13px;
+		color: #222;
+		cursor: pointer;
+	}
+	.cal__day--muted {
+		color: #bdbdbd;
+	}
+	.cal__day--active {
+		background: #7eff57;
+		font-weight: 700;
+	}
+	.dash__list {
+		display: flex;
+		flex-direction: column;
+		gap: 14px;
+	}
+	.memory {
+		background: #fff;
+		border-radius: 16px;
+		padding: 14px;
+		box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+	}
+	.memory__top {
+		@include mx.flex-center;
+		margin-bottom: 10px;
+	}
+	.memory__left {
+		display: flex;
+		align-items: flex-start;
+		gap: 10px;
+	}
+	.memory__emoji {
+		@include mx.flex-center;
+		width: 28px;
+		height: 28px;
+		border-radius: 50%;
+		background: #f2f2f2;
+		font-size: 16px;
+	}
+	.memory__badge {
+		display: inline-flex;
+		align-items: center;
+		gap: 6px;
+		background: #00c2ff;
+		color: #000;
+		font-size: 11px;
+		font-weight: 600;
+		padding: 4px 10px;
+		border-radius: 10px;
+	}
+	.memory__dot {
+		width: 8px;
+		height: 8px;
+		border-radius: 3px;
+		background: #0b0b0b;
+	}
+	.memory__menu {
+		border: none;
+		background: none;
+		cursor: pointer;
+		font-size: 18px;
+		line-height: 1;
+		color: #000;
+	}
+	.memory__title {
+		font-size: 16px;
+		font-weight: 800;
+		color: #000;
+		margin-bottom: 6px;
+	}
+	.memory__text {
+		font-size: 12px;
+		color: #6f6f6f;
+		line-height: 1.35;
+		display: -webkit-box;
+		-webkit-line-clamp: 2;
+		-webkit-box-orient: vertical;
+		overflow: hidden;
+	}
+}
